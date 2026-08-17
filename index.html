@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <title>KURISU // Future Gadget Lab</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="animation.css" />
+  </head>
+  <body data-state="connecting">
+    <canvas id="scene" aria-hidden="true"></canvas>
+
+    <div class="character" aria-hidden="true">
+      <img id="character-art" src="assets/kurisu-particles.jpg" alt="" />
+    </div>
+
+    <main class="interface" id="interface">
+      <header class="topbar">
+        <div class="identity">
+          <span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>
+          <div>
+            <strong>KURISU</strong>
+            <span>LAB MEMBER / 004</span>
+          </div>
+        </div>
+
+        <div class="system-line" aria-label="系统状态">
+          <span><i class="status-dot"></i><b id="connection-label">正在连接</b></span>
+          <span id="latency">-- ms</span>
+          <span id="clock">00:00</span>
+        </div>
+      </header>
+
+      <section class="briefing" aria-label="助手状态">
+        <p class="section-label">CURRENT SESSION</p>
+        <div class="state-row">
+          <span class="state-index" id="state-index">00</span>
+          <h1 id="state-title">连接中</h1>
+        </div>
+        <p class="state-detail" id="state-detail">正在连接本地对话与语音服务。</p>
+        <div class="signal" aria-hidden="true">
+          <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+        </div>
+      </section>
+
+      <aside class="telemetry" aria-label="运行状态">
+        <div class="telemetry-row"><span>QWEN</span><strong id="openai-value">CHECKING</strong></div>
+        <div class="meter"><i id="openai-meter"></i></div>
+        <div class="telemetry-row"><span>VOICE</span><strong id="voice-value">CHECKING</strong></div>
+        <div class="meter"><i id="voice-meter"></i></div>
+        <div class="telemetry-row"><span>CUDA</span><strong id="cuda-value">CHECKING</strong></div>
+      </aside>
+
+      <section class="conversation" aria-live="polite">
+        <div class="transcript" id="transcript" hidden>
+          <span>YOU / TRANSCRIPT</span>
+          <p id="transcript-text"></p>
+        </div>
+
+        <div class="caption" id="caption">
+          <div class="caption-rule" aria-hidden="true"></div>
+          <div class="speaker">
+            <strong>牧濑红莉栖</strong>
+            <span id="caption-state">CONNECTING</span>
+          </div>
+          <p id="caption-text">本地服务连接后即可开始对话。</p>
+          <span class="advance-mark" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <div class="controls" aria-label="对话控制">
+        <button class="talk-button" type="button" id="talk-button" disabled>
+          <span class="talk-indicator" aria-hidden="true"></span>
+          <span id="talk-label">正在连接</span>
+        </button>
+        <button class="icon-button" type="button" id="reset-button" title="新建对话" aria-label="新建对话">
+          <span aria-hidden="true">&#8635;</span>
+        </button>
+        <button class="icon-button song-button" type="button" id="song-button" title="请红莉栖唱几句" aria-label="请红莉栖唱几句">
+          <span aria-hidden="true">&#9834;</span>
+        </button>
+        <button class="icon-button song-button" type="button" id="sing-along-button" title="你唱一句，红莉栖跟唱" aria-label="开始跟唱">
+          <span aria-hidden="true">&#9836;</span>
+        </button>
+        <button class="icon-button" type="button" id="memory-clear-button" title="清除长期记忆" aria-label="清除长期记忆">
+          <span aria-hidden="true">&#9003;</span>
+        </button>
+      </div>
+    </main>
+
+    <div class="toast" id="toast" role="status" hidden></div>
+    <script src="animation.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

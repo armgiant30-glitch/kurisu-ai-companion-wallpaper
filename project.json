@@ -1,0 +1,75 @@
+{
+  "contentrating": "Everyone",
+  "description": "Interactive Kurisu-inspired AI companion wallpaper with local voice conversation, Chinese subtitles, mouse parallax and audio response.",
+  "file": "index.html",
+  "general": {
+    "supportsaudioprocessing": true,
+    "properties": {
+      "schemecolor": {
+        "order": 0,
+        "text": "主题色",
+        "type": "color",
+        "value": "0.20 0.86 0.72"
+      },
+      "steamart": {
+        "order": 1,
+        "text": "角色原图",
+        "type": "combo",
+        "value": "particles",
+        "options": [
+          { "label": "粒子高光版", "value": "particles" },
+          { "label": "经典立绘版", "value": "classic" },
+          { "label": "实验室监视器版", "value": "monitor" }
+        ]
+      },
+      "showinterface": {
+        "order": 10,
+        "text": "显示界面",
+        "type": "bool",
+        "value": true
+      },
+      "showclock": {
+        "order": 11,
+        "text": "显示时钟",
+        "type": "bool",
+        "value": true
+      },
+      "particles": {
+        "order": 20,
+        "text": "环境粒子",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "value": 58
+      },
+      "parallax": {
+        "order": 21,
+        "text": "鼠标视差",
+        "type": "slider",
+        "min": 0,
+        "max": 100,
+        "value": 42
+      },
+      "characterscale": {
+        "order": 22,
+        "text": "角色大小",
+        "type": "slider",
+        "min": 80,
+        "max": 125,
+        "value": 100
+      },
+      "audioresponse": {
+        "order": 23,
+        "text": "音频响应",
+        "type": "bool",
+        "value": true
+      }
+    }
+  },
+  "preview": "preview.png",
+  "tags": ["Anime", "Technology"],
+  "title": "KURISU // Future Gadget Lab",
+  "type": "web",
+  "version": 2,
+  "visibility": "private"
+}

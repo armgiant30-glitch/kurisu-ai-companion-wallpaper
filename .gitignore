@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-*/
+venv/
+
+# Local voice model and synthesis environment (large, not distributed)
+voice-model/
+GPT-SoVITS/
+
+# Runtime data and generated media
+backend/output/
+backend/recordings/
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.db-wal
+backend/data/*.db-shm
+*.wav
+*.mp3
+*.ogg
+*.log
+
+# Source image candidates and caches
+assets/source/
+assets/emotion-sources/
+backend/.matplotlib/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/

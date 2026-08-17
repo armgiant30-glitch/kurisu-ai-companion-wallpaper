@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "source": {
+    "image": "assets/kurisu-particles.jpg",
+    "locked": true,
+    "width": 874,
+    "height": 874,
+    "sha256": "53D0360A9BC097FA70A68269EFAF52498C02DF8013926DEBA8578325A0015CF5",
+    "preserve": ["background", "composition", "costume", "face-shape", "crop"]
+  },
+  "background": {
+    "ready": false,
+    "image": null,
+    "lockedToSource": true
+  },
+  "anchors": {
+    "faceX": 67,
+    "faceY": 31,
+    "mouthX": 67,
+    "mouthY": 42
+  },
+  "clips": {
+    "standby": {
+      "label": "待机",
+      "master": "assets/animation/01-standby.png",
+      "src": "assets/animation/01-standby.webm",
+      "source": "assets/kurisu-particles.jpg",
+      "ready": false,
+      "mode": "scene",
+      "loop": true
+    },
+    "listening": {
+      "label": "聆听",
+      "master": "assets/animation/02-listening.png",
+      "src": "assets/animation/02-listening.webm",
+      "source": "assets/kurisu-particles.jpg",
+      "ready": false,
+      "mode": "scene",
+      "loop": true
+    },
+    "thinking": {
+      "label": "思考",
+      "master": "assets/animation/03-thinking.png",
+      "src": "assets/animation/03-thinking.webm",
+      "source": "assets/kurisu-particles.jpg",
+      "ready": false,
+      "mode": "scene",
+      "loop": true
+    },
+    "speaking-calm": {
+      "label": "平静回应",
+      "master": "assets/animation/04-speaking-calm.png",
+      "src": "assets/animation/04-speaking-calm.webm",
+      "source": "assets/kurisu-particles.jpg",
+      "ready": false,
+      "mode": "scene",
+      "loop": true,
+      "audioReactive": true
+    },
+    "tsundere": {
+      "label": "轻微傲娇",
+      "master": "assets/animation/05-tsundere.png",
+      "src": "assets/animation/05-tsundere.webm",
+      "source": "assets/kurisu-particles.jpg",
+      "ready": false,
+      "mode": "scene",
+      "loop": true,
+      "audioReactive": true
+    },
+    "angry": {
+      "label": "生气",
+      "master": "assets/animation/06-angry.png",
+      "src": "assets/animation/06-angry.webm",
+      "source": "assets/kurisu-particles.jpg",
+      "ready": false,
+      "mode": "scene",
+      "loop": true,
+      "audioReactive": true
+    },
+    "softened": {
+      "label": "被哄软化",
+      "master": "assets/animation/07-softened.png",
+      "src": "assets/animation/07-softened.webm",
+      "source": "assets/kurisu-particles.jpg",
+      "ready": false,
+      "mode": "scene",
+      "loop": true,
+      "audioReactive": true
+    },
+    "warm-smile": {
+      "label": "亲密微笑",
+      "master": "assets/animation/08-warm-smile.png",
+      "src": "assets/animation/08-warm-smile.webm",
+      "source": "assets/kurisu-particles.jpg",
+      "ready": false,
+      "mode": "scene",
+      "loop": true,
+      "audioReactive": true
+    }
+  }
+}
